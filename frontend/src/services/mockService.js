@@ -11,7 +11,7 @@ const SEED_USERS = [
 const SEED_DOCTORS = [
   { _id: "d1", userId: "u2", specialization: "Cardiologist", approved: true },
   { _id: "d2", userId: "u3", specialization: "Dermatologist", approved: true },
-  { _id: "d3", userId: genId(), specialization: "Neurologist", approved: false, pendingUser: { _id: "pending1", name: "Dr. Usman Raza" } },
+  { _id: "d3", userId: genId(), specialization: "Neurologist", approved: false, pendingUser: { _id: "pending1", name: "Usman Raza" } },
 ];
 
 const SEED_APPOINTMENTS = [
