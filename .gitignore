@@ -2,3 +2,4 @@ backend/.env
 frontend/.env
 frontend/dist/
 node_modules/.cache/
+
